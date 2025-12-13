@@ -1,0 +1,16 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/case-studies/layout,_N_T_/case-studies/techflow-rebranding/layout,_N_T_/case-studies/techflow-rebranding/page,_N_T_/case-studies/techflow-rebranding"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/case-studies/techflow-rebranding/__PAGE__",
+    "/case-studies/techflow-rebranding",
+    "/case-studies",
+    "/_index",
+    "/_head"
+  ]
+}
